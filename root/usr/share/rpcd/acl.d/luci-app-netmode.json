@@ -1,0 +1,21 @@
+{
+	"luci-app-netmode": {
+		"description": "Grant access to network mode switch script",
+		"read": {
+			"ubus": {
+				"file": [ "exec" ]
+			},
+			"file": {
+				"/usr/libexec/netmode.sh": [ "exec" ]
+			}
+		},
+		"write": {
+			"ubus": {
+				"file": [ "exec" ]
+			},
+			"file": {
+				"/usr/libexec/netmode.sh": [ "exec" ]
+			}
+		}
+	}
+}
